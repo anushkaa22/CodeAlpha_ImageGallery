@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore a curated photography collection.">
+    <title>VISUALS | Photography Gallery</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <!-- Navigation -->
+    <header class="navbar">
+        <a href="#home" class="logo">VISUALS<span>.</span></a>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#about">About</a>
+        </nav>
+
+        <a href="#gallery" class="nav-button">Explore Gallery</a>
+    </header>
+
+    <main>
+        <!-- Hero -->
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <p class="eyebrow">A COLLECTION OF MOMENTS</p>
+
+                <h1>
+                    See the world<br>
+                    through <em>our lens.</em>
+                </h1>
+
+                <p class="hero-description">
+                    Discover beautiful moments, breathtaking landscapes
+                    and stories captured through photography.
+                </p>
+
+                <a href="#gallery" class="explore-button">
+                    Explore Collection
+                </a>
+            </div>
+
+            <div class="hero-image">
+                <img
+                    src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=1200"
+                    alt="Beautiful mountain landscape">
+                <span>THE ART OF SEEING</span>
+            </div>
+        </section>
+
+        <!-- Gallery -->
+        <section class="gallery-section" id="gallery">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">CURATED PHOTOGRAPHY</p>
+                    <h2>Our Gallery<span>.</span></h2>
+                </div>
+
+                <p class="photo-count">
+                    A visual journey through different worlds.
+                </p>
+            </div>
+
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">
+                    All Photos
+                </button>
+                <button class="filter-btn" data-filter="nature">
+                    Nature
+                </button>
+                <button class="filter-btn" data-filter="travel">
+                    Travel
+                </button>
+                <button class="filter-btn" data-filter="architecture">
+                    Architecture
+                </button>
+                <button class="filter-btn" data-filter="wildlife">
+                    Wildlife
+                </button>
+            </div>
+
+            <div class="gallery-grid">
+                <article class="gallery-item" data-category="nature">
+                    <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=900" alt="Forest landscape">
+                    <div class="image-overlay">
+                        <span>Nature</span>
+                        <h3>Into the Wild</h3>
+                    </div>
+                </article>
+
+                <article class="gallery-item" data-category="travel">
+                    <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=900" alt="Mountain scenery">
+                    <div class="image-overlay">
+                        <span>Travel</span>
+                        <h3>Mountain Escape</h3>
+                    </div>
+                </article>
+
+                <article class="gallery-item" data-category="architecture">
+                    <img src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?w=900" alt="Modern building">
+                    <div class="image-overlay">
+                        <span>Architecture</span>
+                        <h3>Modern Lines</h3>
+                    </div>
+                </article>
+
+                <article class="gallery-item" data-category="wildlife">
+                    <img src="https://images.unsplash.com/photo-1549366021-9f761d450615?w=900" alt="Elephant in nature">
+                    <div class="image-overlay">
+                        <span>Wildlife</span>
+                        <h3>Gentle Giants</h3>
+                    </div>
+                </article>
+
+                <article class="gallery-item" data-category="nature">
+                    <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=900" alt="Sunrise landscape">
+                    <div class="image-overlay">
+                        <span>Nature</span>
+                        <h3>Golden Morning</h3>
+                    </div>
+                </article>
+
+                <article class="gallery-item" data-category="travel">
+                    <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=900" alt="Travel destination">
+                    <div class="image-overlay">
+                        <span>Travel</span>
+                        <h3>New Horizons</h3>
+                    </div>
+                </article>
+
+                <article class="gallery-item" data-category="architecture">
+                    <img src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?w=900" alt="Architectural structure">
+                    <div class="image-overlay">
+                        <span>Architecture</span>
+                        <h3>Urban Geometry</h3>
+                    </div>
+                </article>
+
+                <article class="gallery-item" data-category="wildlife">
+                    <img src="https://images.unsplash.com/photo-1557050543-4d5f4e07ef46?w=900" alt="Wildlife photography">
+                    <div class="image-overlay">
+                        <span>Wildlife</span>
+                        <h3>Wilderness</h3>
+                    </div>
+                </article>
+
+                <article class="gallery-item" data-category="nature">
+                    <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=900" alt="Lake surrounded by mountains">
+                    <div class="image-overlay">
+                        <span>Nature</span>
+                        <h3>Peaceful Waters</h3>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- About -->
+        <section class="about-section" id="about">
+            <p class="eyebrow">BEHIND THE LENS</p>
+
+            <h2>Every picture tells a story.</h2>
+
+            <p>
+                This gallery celebrates the beauty of our world through
+                photography. Every frame captures a unique moment,
+                a different perspective and a story worth remembering.
+            </p>
+
+            <img
+                class="about-image"
+                src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=1200"
+                alt="Mountain lake reflecting the landscape">
+        </section>
+    </main>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox" aria-hidden="true">
+        <button class="close-btn" id="closeBtn" aria-label="Close">
+            &times;
+        </button>
+
+        <button class="lightbox-nav prev-btn" id="prevBtn" aria-label="Previous">
+            &#10094;
+        </button>
+
+        <div class="lightbox-content">
+            <img src="" alt="" id="lightboxImage">
+
+            <div class="lightbox-caption">
+                <h3 id="lightboxTitle"></h3>
+                <p id="lightboxCategory"></p>
+                <span id="imageCounter"></span>
+            </div>
+        </div>
+
+        <button class="lightbox-nav next-btn" id="nextBtn" aria-label="Next">
+            &#10095;
+        </button>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <a href="#home" class="logo">VISUALS<span>.</span></a>
+        <p>© 2026 VISUALS. All rights reserved.</p>
+    </footer>
+</body>
+</html>
